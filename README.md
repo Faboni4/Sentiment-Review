@@ -11,8 +11,7 @@ A curated sentiment classification dataset of consumer product and service revie
 ---
 
 ## Annotation Preview
-![Label Studio Sentiment Preview](examples/Sentiment Review - Screenshot .png)
-
+![Label Studio Sentiment Preview](examples)
 ---
 
 ## Sentiment Label Schema
