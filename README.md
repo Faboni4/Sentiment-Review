@@ -16,12 +16,12 @@ A curated sentiment classification dataset of consumer product and service revie
 
 ## Sentiment Label Schema
 
-| Sentiment Label | Definition | Dataset Example |
+| Sentiment Label | Definition | 
 | :--- | :--- | :--- |
-| **`Positive`** | Expresses clear satisfaction, praise, or intent to repurchase (including positive emojis). | *"Battery lasts two days. Love it!"* |
-| **`Negative`** | Expresses dissatisfaction, complaints, product/delivery issues, or **negative sarcasm**. | *"Oh great, another update that breaks everything. Fantastic."* |
-| **`Neutral`** | Purely objective product specifications or general inquiries with no emotional valence. | *"Does it come with a charger?"* |
-| **`Mixed`** | Contains both explicit praise and explicit criticism within the same review. | *"Great camera, but the battery barely lasts a day."* |
+| **`Positive`** | Expresses clear satisfaction, praise, or intent to repurchase (including positive emojis). | 
+| **`Negative`** | Expresses dissatisfaction, complaints, product/delivery issues, or **negative sarcasm**. | 
+| **`Neutral`** | Purely objective product specifications or general inquiries with no emotional valence. | 
+| **`Mixed`** | Contains both explicit praise and explicit criticism within the same review. |
 
 ---
 
