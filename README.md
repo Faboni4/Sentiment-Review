@@ -5,8 +5,8 @@ A curated sentiment classification dataset of consumer product and service revie
 
 * **Annotation Tool:** Label Studio
 * **Task Type:** Multi-Class Text Classification (Sentiment Analysis)
-* **Export Format:** CSV
 * **Label Classes:** `Positive`, `Negative`, `Neutral`, `Mixed`
+* **Dataset Scale:** 108 annotated consumer reviews
 
 ---
 
