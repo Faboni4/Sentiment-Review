@@ -17,7 +17,7 @@ A curated sentiment classification dataset of consumer product and service revie
 ## Sentiment Label Schema
 
 | Sentiment Label | Definition | 
-| :--- | :--- | :--- |
+| :--- | :--- |
 | **`Positive`** | Expresses clear satisfaction, praise, or intent to repurchase (including positive emojis). | 
 | **`Negative`** | Expresses dissatisfaction, complaints, product/delivery issues, or **negative sarcasm**. | 
 | **`Neutral`** | Purely objective product specifications or general inquiries with no emotional valence. | 
